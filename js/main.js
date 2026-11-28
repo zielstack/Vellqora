@@ -244,7 +244,7 @@ function initContactForm() {
  * Subtle Scroll Reveal Animation Observer
  */
 function initScrollAnimations() {
-  const revealElements = document.querySelectorAll('.about-card, .value-box, .tech-flagship-module, .tech-approach-module, .tech-diagnostic-module, .governance-block, .standards-card, .partnership-pillar-card, .step-card, .team-member-card');
+  const revealElements = document.querySelectorAll('.about-card, .value-box, .tech-flagship-module, .tech-approach-module, .tech-diagnostic-module, .governance-block, .standards-card, .standards-editorial-row, .bp-image, .bp-pillar-item, .dept-channel-card, .dept-protocol-box, .partnership-pillar-card, .step-card, .team-member-card');
 
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries, obs) => {
