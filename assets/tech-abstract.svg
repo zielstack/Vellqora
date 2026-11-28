@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="techBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B1E1C" />
+      <stop offset="100%" stop-color="#242825" />
+    </linearGradient>
+    <linearGradient id="goldBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B5A58A" stop-opacity="0" />
+      <stop offset="50%" stop-color="#B5A58A" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#D8D0C4" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#techBg)" />
+  
+  <!-- Precision skin diagnostic contours -->
+  <g stroke="#B5A58A" stroke-width="1" fill="none" opacity="0.35">
+    <ellipse cx="400" cy="300" rx="320" ry="200" />
+    <ellipse cx="400" cy="300" rx="270" ry="160" stroke-dasharray="3 5" />
+    <ellipse cx="400" cy="300" rx="210" ry="120" />
+    <ellipse cx="400" cy="300" rx="140" ry="80" stroke-dasharray="2 4" />
+    <ellipse cx="400" cy="300" rx="70" ry="40" />
+  </g>
+
+  <!-- Crosshairs and optical measurement lines -->
+  <g stroke="#D8D0C4" stroke-width="0.75" opacity="0.4">
+    <line x1="400" y1="60" x2="400" y2="540" />
+    <line x1="60" y1="300" x2="740" y2="300" />
+    <circle cx="400" cy="300" r="4" fill="#B5A58A" />
+  </g>
+
+  <!-- Laser / Energy emission waves -->
+  <path d="M100 450 Q 250 200, 400 300 T 700 150" fill="none" stroke="url(#goldBeam)" stroke-width="2.5" />
+  <path d="M120 480 Q 270 230, 400 320 T 680 180" fill="none" stroke="#B5A58A" stroke-width="1" opacity="0.3" />
+
+  <!-- Data telemetry nodes -->
+  <g fill="#B5A58A" opacity="0.75">
+    <circle cx="280" cy="220" r="3" />
+    <circle cx="520" cy="240" r="3" />
+    <circle cx="340" cy="380" r="3" />
+    <circle cx="480" cy="370" r="3" />
+  </g>
+
+  <text x="70" y="80" font-family="'General Sans', sans-serif" font-weight="600" font-size="11" letter-spacing="1.5" fill="#B5A58A" opacity="0.85">OPTICAL MULTISPECTRAL TOPOGRAPHY</text>
+  <text x="70" y="100" font-family="'Source Sans 3', sans-serif" font-size="9.5" letter-spacing="1" fill="#8E9995">PRECISION PARAMETER MATRIX: 99.4% CONFORMANCE</text>
+  <text x="70" y="540" font-family="'General Sans', sans-serif" font-weight="500" font-size="10" letter-spacing="1.5" fill="#D8D0C4" opacity="0.8">VELLQORA ADVANCED CLINICAL TECHNOLOGY PROTOCOL</text>
+</svg>

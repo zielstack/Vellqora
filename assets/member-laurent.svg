@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGradVance" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#262A28" />
+      <stop offset="50%" stop-color="#1F2321" />
+      <stop offset="100%" stop-color="#171A18" />
+    </linearGradient>
+    <radialGradient id="glowChampagneVance" cx="50%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#B5A58A" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#B5A58A" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bgGradVance)" />
+  <circle cx="300" cy="270" r="180" fill="url(#glowChampagneVance)" />
+  
+  <!-- Optical diagnostics & geometric precision lines -->
+  <g fill="none" stroke="#B5A58A" stroke-width="1" opacity="0.3">
+    <ellipse cx="300" cy="250" rx="130" ry="80" stroke-dasharray="3 5" />
+    <ellipse cx="300" cy="250" rx="90" ry="130" stroke-dasharray="3 5" />
+    <circle cx="300" cy="250" r="120" />
+  </g>
+
+  <!-- Stylized Figure -->
+  <g fill="#2D3230" stroke="#B5A58A" stroke-width="1">
+    <!-- Shoulders -->
+    <path d="M170 680 C190 510, 245 460, 300 460 C355 460, 410 510, 430 680 Z" fill="#242826" />
+    <!-- V-collar executive profile -->
+    <path d="M270 470 L300 560 L330 470" stroke="#B5A58A" stroke-width="1.5" fill="none" />
+    <!-- Head silhouette -->
+    <ellipse cx="300" cy="285" rx="66" ry="85" fill="#363C39" stroke="#B5A58A" stroke-width="1.5" />
+    <path d="M234 270 C234 210, 366 210, 366 270 C366 310, 350 360, 350 360 L250 360 C250 360, 234 310, 234 270 Z" fill="#292F2C" opacity="0.7" />
+  </g>
+
+  <!-- Title Badge -->
+  <rect x="190" y="650" width="220" height="34" rx="2" fill="#202321" stroke="#B5A58A" stroke-width="1" />
+  <text x="300" y="672" text-anchor="middle" font-family="'General Sans', sans-serif" font-weight="600" font-size="10.5" letter-spacing="1.8" fill="#B5A58A">DR. MIREILLE LAURENT, PH.D.</text>
+  
+  <text x="300" y="720" text-anchor="middle" font-family="'General Sans', sans-serif" font-weight="500" font-size="10" letter-spacing="2.5" fill="#8E9995">AESTHETIC TECHNOLOGY // R&amp;D</text>
+</svg>

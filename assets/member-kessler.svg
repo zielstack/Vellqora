@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGradSterling" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A2E2C" />
+      <stop offset="50%" stop-color="#202321" />
+      <stop offset="100%" stop-color="#181B19" />
+    </linearGradient>
+    <radialGradient id="glowChampagne" cx="50%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#B5A58A" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#B5A58A" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bgGradSterling)" />
+  <circle cx="300" cy="270" r="180" fill="url(#glowChampagne)" />
+  
+  <!-- Architectural silhouette of physician leader -->
+  <g fill="none" stroke="#B5A58A" stroke-width="1.5" opacity="0.35">
+    <circle cx="300" cy="250" r="110" />
+    <ellipse cx="300" cy="550" rx="200" ry="140" />
+    <line x1="300" y1="50" x2="300" y2="700" stroke-dasharray="4 6" opacity="0.25" />
+    <line x1="50" y1="400" x2="550" y2="400" stroke-dasharray="4 6" opacity="0.25" />
+  </g>
+
+  <!-- Stylized Figure -->
+  <g fill="#2D3230" stroke="#B5A58A" stroke-width="1">
+    <!-- Shoulders / Coat -->
+    <path d="M160 680 C180 500, 240 450, 300 450 C360 450, 420 500, 440 680 Z" fill="#242826" />
+    <!-- Lapels -->
+    <path d="M260 460 L300 580 L340 460" stroke="#B5A58A" stroke-width="1.5" fill="none" />
+    <line x1="300" y1="580" x2="300" y2="680" stroke="#B5A58A" stroke-width="1" />
+    <!-- Head silhouette -->
+    <ellipse cx="300" cy="290" rx="70" ry="90" fill="#383E3B" stroke="#B5A58A" stroke-width="1.5" />
+  </g>
+
+  <!-- Title Badge / Monogram -->
+  <rect x="230" y="650" width="140" height="34" rx="2" fill="#202321" stroke="#B5A58A" stroke-width="1" />
+  <text x="300" y="672" text-anchor="middle" font-family="'General Sans', sans-serif" font-weight="600" font-size="11" letter-spacing="2" fill="#B5A58A">DR. KESSLER</text>
+  
+  <text x="300" y="720" text-anchor="middle" font-family="'General Sans', sans-serif" font-weight="500" font-size="10" letter-spacing="2.5" fill="#8E9995">CHIEF MEDICAL OFFICER // FAAD</text>
+</svg>
