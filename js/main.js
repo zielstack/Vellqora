@@ -94,34 +94,10 @@ function initNavigation() {
 }
 
 /**
- * Leadership Portrait Switcher (Tracy Paosini Portrait I & II)
+ * Leadership Gallery (Tracy Paosini Dual Portrait Gallery)
  */
 function initLeaderPortraitSwitcher() {
-  const portraitImg = document.getElementById('leader-portrait-img');
-  const switcherBtns = document.querySelectorAll('.switcher-btn');
-
-  if (!portraitImg || switcherBtns.length === 0) return;
-
-  switcherBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const targetSrc = btn.getAttribute('data-image');
-      if (!targetSrc || portraitImg.getAttribute('src') === targetSrc) return;
-
-      switcherBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      // Smooth fade transition
-      portraitImg.style.opacity = '0';
-      setTimeout(() => {
-        portraitImg.src = targetSrc;
-        portraitImg.onload = () => {
-          portraitImg.style.opacity = '1';
-        };
-        // fallback in case cached
-        portraitImg.style.opacity = '1';
-      }, 250);
-    });
-  });
+  // Dual-photo gallery now permanently displays both portraits simultaneously
 }
 
 /**

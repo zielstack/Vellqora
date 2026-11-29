@@ -927,208 +927,299 @@ img {
   pointer-events: none;
 }
 
-.leadership-grid {
-  display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  gap: 4.5rem;
-  align-items: center;
-}
-
-/* Portrait Presentation Area */
-.leader-portrait-wrapper {
-  position: relative;
-}
-
-.portrait-frame {
-  position: relative;
-  border: 1px solid rgba(182, 161, 127, 0.35);
-  padding: 1.2rem;
-  background: var(--pure-white);
-  box-shadow: var(--shadow-card);
-}
-
-.portrait-container {
+/* ==========================================================================
+   03. LEADERSHIP & GOVERNANCE — Layered Luxury Editorial Art Direction
+   ========================================================================== */
+.leadership-section {
+  background-color: var(--warm-ivory);
+  color: var(--dark-warm-text);
   position: relative;
   overflow: hidden;
-  height: 540px;
-  background: #E8E4DA;
 }
 
-.portrait-img {
+.leadership-decor {
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(182, 161, 127, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Editorial Section Header */
+.editorial-section-header {
+  margin-bottom: 2.5rem;
+}
+
+/* Master Bilateral Editorial Profile Container */
+.bilateral-profile-wrapper {
+  position: relative;
+  margin-bottom: 5.5rem;
+}
+
+/* Three-column Bilateral Grid: Left Portrait + Center Content + Right Portrait */
+.bilateral-layout-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 320px) 1.5fr minmax(280px, 320px);
+  gap: 2.75rem;
+  align-items: stretch; /* Stretch left and right portraits to match center content full-height */
+  margin-bottom: 4rem;
+}
+
+/* Bilateral Flank Containers (Left & Right Portraits) */
+.bilateral-flank {
+  position: relative;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  transition: opacity 0.5s ease, transform 0.6s ease;
-}
-
-.portrait-frame:hover .portrait-img {
-  transform: scale(1.02);
-}
-
-/* Portrait View Switcher */
-.portrait-switcher {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-top: 1rem;
-  padding: 0.6rem 0.2rem;
-  border-top: 1px solid rgba(182, 161, 127, 0.22);
-}
-
-.switcher-label {
-  font-family: var(--font-ui);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--muted-warm-text);
-  font-weight: 500;
-}
-
-.switcher-buttons {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.switcher-btn {
-  background: transparent;
-  border: 1px solid rgba(182, 161, 127, 0.35);
-  color: var(--muted-warm-text);
-  padding: 0.3rem 0.75rem;
-  font-size: 0.72rem;
-  font-family: var(--font-ui);
-  font-weight: 500;
-  cursor: pointer;
-  letter-spacing: 0.04em;
-  transition: var(--transition-fast);
-}
-
-.switcher-btn:hover,
-.switcher-btn.active {
-  background: var(--champagne-beige);
-  color: #FFFFFF;
-  border-color: var(--champagne-beige);
-}
-
-/* Biography & Profile Details */
-.leader-bio-wrapper {
-  padding-left: 0.5rem;
-}
-
-.leader-role-tag {
-  display: inline-block;
-  font-family: var(--font-ui);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--champagne-beige);
-  margin-bottom: 0.5rem;
-  font-weight: 600;
-}
-
-.leader-name {
-  font-family: var(--font-heading);
-  font-size: clamp(2.15rem, 3.4vw, 2.85rem);
-  font-weight: 600;
-  color: var(--dark-warm-text);
-  margin-bottom: 0.45rem;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-}
-
-.leader-position {
-  font-family: var(--font-heading);
-  font-size: 1.15rem;
-  font-style: normal;
-  color: var(--champagne-beige);
-  margin-bottom: 1.6rem;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-}
-
-/* Supplied Corporate Details Card */
-.leader-identity-strip {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.5rem;
-  padding: 1.3rem 1.6rem;
-  background: var(--pure-white);
-  border: 1px solid rgba(182, 161, 127, 0.30);
-  box-shadow: var(--shadow-subtle);
-  margin-bottom: 2rem;
-}
-
-.identity-item {
   display: flex;
   flex-direction: column;
 }
 
-.identity-label {
+.flank-image-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+  overflow: hidden;
+  background: #E8E4DA;
+  border: 1px solid rgba(182, 161, 127, 0.40);
+  box-shadow: 0 18px 42px -12px rgba(41, 42, 38, 0.14);
+}
+
+.flank-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.7s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.flank-image-frame:hover .flank-portrait-img {
+  transform: scale(1.035);
+}
+
+/* Integrated Luxury Caption Overlay at the bottom of the photo */
+.flank-caption-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 2.5rem 1.25rem 1rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(35, 36, 32, 0.85) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
   font-family: var(--font-ui);
   font-size: 0.72rem;
-  letter-spacing: 0.06em;
+  font-weight: 600;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--muted-warm-text);
-  margin-bottom: 0.25rem;
-  font-weight: 600;
+  color: #FFFFFF;
+  z-index: 2;
+  pointer-events: none;
 }
 
-.identity-value {
+.flank-caption-overlay .flank-idx {
+  color: var(--champagne-beige);
+  font-size: 0.82rem;
+}
+
+.flank-caption-overlay .flank-sep {
+  color: rgba(182, 161, 127, 0.6);
+}
+
+.flank-caption-overlay .flank-tag {
+  color: #F7F5F0;
+}
+
+/* ==========================================================================
+   CENTER SUITE: IDENTITY, NARRATIVE & BIOGRAPHY
+   ========================================================================== */
+.bilateral-center-suite {
+  padding: 0 0.5rem;
+}
+
+.center-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
   font-family: var(--font-ui);
-  font-size: 0.95rem;
-  color: var(--dark-warm-text);
-  font-weight: 500;
-  user-select: text;
-}
-
-.identity-value.phone-non-clickable {
-  cursor: default;
-  color: var(--dark-warm-text);
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--champagne-beige);
+  margin-bottom: 0.65rem;
 }
 
-.leader-bio-text {
+.eyebrow-accent {
+  font-size: 0.68rem;
+  color: var(--champagne-beige);
+}
+
+.center-leader-name {
+  font-family: var(--font-heading);
+  font-size: clamp(2.6rem, 3.8vw, 3.6rem);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  color: var(--dark-warm-text);
+  text-transform: uppercase;
+  margin: 0 0 0.75rem;
+}
+
+.center-title-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.85rem;
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid rgba(182, 161, 127, 0.28);
+}
+
+.center-title-line .title-role {
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--champagne-beige);
+}
+
+.center-title-line .title-divider {
+  color: rgba(182, 161, 127, 0.40);
+}
+
+.center-title-line .title-org {
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--dark-warm-text);
+}
+
+/* Editorial Pullquote */
+.center-editorial-quote {
+  position: relative;
+  margin-bottom: 2rem;
+  padding: 0.25rem 0 0.25rem 1.6rem;
+  border-left: 2px solid var(--champagne-beige);
+}
+
+.center-editorial-quote .quote-mark {
+  position: absolute;
+  top: -1.2rem;
+  left: 0.2rem;
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  line-height: 1;
+  color: rgba(182, 161, 127, 0.25);
+  pointer-events: none;
+}
+
+.center-editorial-quote .quote-text {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.12rem, 1.5vw, 1.28rem);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--dark-warm-text);
+  letter-spacing: -0.01em;
+}
+
+/* Center Biography Narrative */
+.center-bio-narrative {
   font-family: var(--font-body);
-  font-size: 1.05rem;
-  line-height: 1.75;
+  font-size: 1.02rem;
+  line-height: 1.8;
   color: var(--muted-warm-text);
-  margin-bottom: 1.5rem;
 }
 
-/* Strategic Focus Pillars */
-.leader-pillars {
+.center-bio-narrative .bio-para {
+  margin-bottom: 1.15rem;
+}
+
+.center-bio-narrative .bio-para:last-child {
+  margin-bottom: 0;
+}
+
+.center-bio-narrative .bio-lead {
+  font-size: 1.1rem;
+  color: var(--dark-warm-text);
+  line-height: 1.75;
+}
+
+/* Bottom Strip: Three Leadership Pillars (Minimal Editorial Arrangement, Zero Boxes) */
+.editorial-pillars-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.25rem;
-  margin-top: 1.75rem;
-  padding-top: 1.75rem;
-  border-top: 1px solid rgba(182, 161, 127, 0.25);
+  gap: 3.5rem;
+  padding-top: 3.25rem;
+  border-top: 1px solid rgba(182, 161, 127, 0.35);
+  position: relative;
 }
 
-.pillar-item {
-  padding: 1rem;
-  background: var(--pure-white);
-  border: 1px solid rgba(182, 161, 127, 0.25);
-  border-left: 2px solid var(--champagne-beige);
-  box-shadow: var(--shadow-subtle);
+.editorial-pillar-col {
+  position: relative;
 }
 
-.pillar-title {
+/* Fine vertical separator between columns on desktop */
+.editorial-pillar-col:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: -1.75rem;
+  width: 1px;
+  height: 100%;
+  background: rgba(182, 161, 127, 0.25);
+}
+
+.pillar-eyebrow {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+}
+
+.pillar-idx {
   font-family: var(--font-heading);
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--dark-warm-text);
-  margin-bottom: 0.35rem;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--champagne-beige);
+  line-height: 1;
+  letter-spacing: -0.02em;
 }
 
-.pillar-desc {
-  font-family: var(--font-body);
-  font-size: 0.88rem;
+.pillar-domain {
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
   color: var(--muted-warm-text);
-  line-height: 1.55;
-  margin-bottom: 0;
+}
+
+.pillar-heading {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--dark-warm-text);
+  letter-spacing: -0.01em;
+  margin: 0 0 0.65rem;
+}
+
+.pillar-text {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--muted-warm-text);
+  margin: 0;
 }
 
 /* ==========================================================================
@@ -2719,35 +2810,25 @@ img {
   flex-grow: 1;
 }
 
-.dept-routing {
-  border-top: 1px solid rgba(182, 161, 127, 0.22);
-  padding-top: 0.75rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-}
-
-.routing-label {
-  font-family: var(--font-ui);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--muted-warm-text);
-  font-weight: 600;
-}
-
-.dept-channel-link {
-  font-family: var(--font-ui);
-  font-size: 0.88rem;
+.protocol-email-lead {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
   font-weight: 600;
   color: var(--dark-warm-text);
+  margin-bottom: 0.35rem;
+}
+
+.protocol-email-text {
+  color: var(--champagne-beige);
   text-decoration: none;
-  word-break: break-all;
+  font-family: var(--font-ui);
+  font-weight: 600;
   transition: color 0.2s ease;
 }
 
-.dept-channel-link:hover {
-  color: var(--champagne-beige);
+.protocol-email-text:hover {
+  color: var(--dark-warm-text);
+  text-decoration: underline;
 }
 
 .dept-protocol-box {
@@ -2981,14 +3062,40 @@ img {
     position: static;
   }
 
-  .leadership-grid {
+  .bilateral-layout-grid {
     grid-template-columns: 1fr;
-    gap: 3.5rem;
+    gap: 3rem;
   }
 
-  .leader-portrait-wrapper {
-    max-width: 540px;
+  .bilateral-flank-left,
+  .bilateral-flank-right {
+    max-width: 380px;
     margin: 0 auto;
+  }
+
+  .flank-image-frame {
+    height: auto;
+    aspect-ratio: 3.1 / 4.2;
+    min-height: auto;
+  }
+
+  .bilateral-center-suite {
+    padding: 0;
+  }
+
+  .editorial-pillars-row {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+    padding-top: 2.5rem;
+  }
+
+  .editorial-pillar-col:not(:last-child)::after {
+    display: none;
+  }
+
+  .editorial-pillar-col:not(:last-child) {
+    padding-bottom: 2rem;
+    border-bottom: 1px solid rgba(182, 161, 127, 0.20);
   }
 
   .leadership-team-grid {
@@ -3232,6 +3339,46 @@ img {
     position: static;
     margin-top: 1.25rem;
     max-width: 100%;
+  }
+
+  .bilateral-profile-wrapper {
+    margin-bottom: 4rem;
+  }
+
+  .bilateral-layout-grid {
+    gap: 2.5rem;
+  }
+
+  .bilateral-flank-left,
+  .bilateral-flank-right {
+    max-width: 320px;
+  }
+
+  .flank-image-frame {
+    height: auto;
+    aspect-ratio: 3.1 / 4.2;
+    min-height: auto;
+  }
+
+  .center-leader-name {
+    font-size: 2.25rem;
+  }
+
+  .center-title-line {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.15rem;
+  }
+
+  .center-title-line .title-divider {
+    display: none;
+  }
+
+  .center-editorial-quote {
+    padding-left: 1.25rem;
+    margin-bottom: 1.65rem;
   }
 
   .leadership-team-grid {
