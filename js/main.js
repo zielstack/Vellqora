@@ -94,7 +94,7 @@ function initNavigation() {
 }
 
 /**
- * Leadership Gallery (Tracy Paosini Dual Portrait Gallery)
+ * Leadership Gallery (Peta Pausini Dual Portrait Gallery)
  */
 function initLeaderPortraitSwitcher() {
   // Dual-photo gallery now permanently displays both portraits simultaneously
